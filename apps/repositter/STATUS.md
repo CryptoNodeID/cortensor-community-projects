@@ -22,7 +22,7 @@ The findings matrix has 22 numbered findings: 1 maintainer confirmed, 5 filed fi
 
 Findings arithmetic: 1 confirmed (F9) + 5 filed findings (F2, F4, F7, F8 and F16) + 14 self reported (including compound F19) + 2 historical = 22. The five filed findings sit across four issues because F4 and F8 share issue 1281; a fifth filed issue, 1230, covers only the invented tool mechanism component of compound F19, so five filed issues touch six finding labels without double counting F19.
 
-Hosted demo video: https://youtu.be/sZb9w1C5e04. This community PR replaces the original PR 224, which disappeared after the repository move.
+Hosted demo video: https://youtu.be/sZb9w1C5e04. Community PR: https://github.com/CryptoNodeID/cortensor-community-projects/pull/2 (replacement for the original PR 224, which disappeared after the repository move).
 
 ## Relay and memory records
 
