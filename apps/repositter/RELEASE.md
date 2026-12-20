@@ -9,7 +9,7 @@ RepoSitter, Cortensor Hackathon #5 entry, updated Dec 19, 2026.
 5. DoraHacks BUIDL 51339: https://dorahacks.io/build/51339
 6. Community PR: https://github.com/CryptoNodeID/cortensor-community-projects/pull/2 (replacement for the original PR 224, which disappeared after the repository move)
 7. SDK: `openminion==0.1.27`
-8. Tests: 646 collected tests passing
+8. Tests: 653 collected tests passing from 372 test functions
 9. Verifier: offline evidence verifier 28/28
 10. CI green, deploy green, Pages green
 11. Probes: live probe suite 108/108
@@ -41,4 +41,4 @@ Memory records are two separate records: run 00 recorded issue 759 on 15 Nov 202
 
 Nine visuals are in `docs/assets` in the main repo: proof at a glance, findings matrix, closed loop, hosted classify hedge, and dashboard desktop, triage, approval gate, findings and mobile views.
 
-One external user run by Pax on 19 Dec 2026 ran five classify plus quorum and the closed loop, with disagreement/inconsistency recorded; Gemini carried the run, then Portal landed later. Record: https://github.com/Godson-droid/repositter/blob/main/docs/EXTERNAL_USER_RUN_2026_12_19.md Proposed pricing is untested. No revenue. On 19 Dec 2026, Alex Chernysh replied declining a pilot for now, praised the honest benchmarks and human approval, gave RepoSitter its first GitHub star (star count 1), and added it to the Awesome Misfit Machines catalog: https://sipyourdrink-ltd.github.io/awesome-misfit-machines/ . Alex Chernysh is not a user; that is not a pilot completion, revenue or pricing evidence.
+Two external user runs by Pax and Samuel (both 19 Dec 2026) are recorded; Pax ran five classify plus quorum and the closed loop, with disagreement/inconsistency recorded; Gemini carried the run, then Portal landed later. Record: https://github.com/Godson-droid/repositter/blob/main/docs/EXTERNAL_USER_RUN_2026_12_19.md Proposed pricing is untested. No revenue. On 19 Dec 2026, Alex Chernysh replied declining a pilot for now, praised the honest benchmarks and human approval, gave RepoSitter its first GitHub star (star count 1), and added it to the Awesome Misfit Machines catalog: https://sipyourdrink-ltd.github.io/awesome-misfit-machines/ . Alex Chernysh is not a user; that is not a pilot completion, revenue or pricing evidence.
