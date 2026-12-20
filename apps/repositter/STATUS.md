@@ -2,7 +2,7 @@
 
 ## Current state
 
-646 collected tests passing. The offline evidence verifier passes 28/28. CI green, deploy green, and Pages green. The live probe suite passes 108/108.
+653 collected tests passing from 372 test functions. The offline evidence verifier passes 28/28. CI green, deploy green, and Pages green. The live probe suite passes 108/108.
 
 The hosted dashboard is live at https://repositter-classify.onrender.com and is the default dashboard route. In default fast classify, Portal Gemma is configured first server side and the Gemini hedge starts after 5 seconds. Completion mode uses max_tokens 768, an 80-second hedge, and an 88-second provider timeout. A genuine hosted Portal completion landed on 19 Dec 2026 in request 585f82e266c04223 in 71.753 seconds, completion chatcmpl-889, winner portal-gemma, portal_completion_achieved true, gateway request gw-5db51578-d85f-4410-a391-620155919fba, HTTP 200 finish stop, 313 characters, category docs, priority medium, suggested label documentation, Gemini not started, fallback false, and health counted it in the verdict.
 
@@ -37,8 +37,8 @@ Memory records are two separate records: run 00 recorded issue 759 on 15 Nov 202
 3. Current real write proof is scoped: one approved bug label landed on scratch issue 1 on 19 Dec 2026, separate from the historical November scratch label proof.
 4. The v8 guard never fired historically; the V13 fresh holdout guard is confirmed by the preregistered rule (89 of 160, 55.6 percent).
 5. F2 is narrowed to the docs only slice described above. No wider claim is made.
-6. One external user run by Pax on 19 Dec 2026 ran five classify plus quorum and the closed loop, with disagreement/inconsistency recorded; Gemini carried the run, then Portal landed later. Record: https://github.com/Godson-droid/repositter/blob/main/docs/EXTERNAL_USER_RUN_2026_12_19.md Proposed pricing is untested, no revenue, and Alex Chernysh is not a user.
+6. Two external user runs by Pax and Samuel (both 19 Dec 2026) are recorded; Pax ran five classify plus quorum and the closed loop, with disagreement/inconsistency recorded; Gemini carried the run, then Portal landed later. Record: https://github.com/Godson-droid/repositter/blob/main/docs/EXTERNAL_USER_RUN_2026_12_19.md Proposed pricing is untested, no revenue, and Alex Chernysh is not a user.
 
 Nine visuals are in `docs/assets` in the main repo: proof at a glance, findings matrix, closed loop, hosted classify hedge, and dashboard desktop, triage, approval gate, findings and mobile views. Pricing is proposed and untested in MARKET_AND_PRICING.md in the main repo.
 
-Source repo main is at 58059b7 with CI run 145 green, and DoraHacks BUIDL 51339 is live.
+Source repo proof figures were aligned at c336f44 with CI run 253 green, with later denominator and external-run doc commits on main, and DoraHacks BUIDL 51339 is live.
